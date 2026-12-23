@@ -10,10 +10,10 @@
   <meta property="og:title" content="Kyungmin Kim | Korea Aerospace University">
   <meta property="og:description" content="Research on aircraft trajectories and multi-agent air traffic modeling at Korea Aerospace University.">
   <meta property="og:url" content="https://kyungmin-kim-2000.github.io/">
-  <meta property="og:image" content="https://kyungmin-kim-2000.github.io/arrival-map.png">
+  <meta property="og:image" content="https://kyungmin-kim-2000.github.io/arrival-map.png?scitech2026">
   <meta property="og:image:alt" content="Six flights approaching Incheon International Airport">
   <link rel="icon" type="image/svg+xml" href="favicon.svg">
-  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="style.css?scitech2026">
   <script src="site.js" defer></script>
   <script type="application/ld+json">
   {
@@ -60,10 +60,10 @@
     <section aria-labelledby="research">
       <h2 id="research">Selected Research</h2>
       <article id="eta">
-        <a class="visual movie" href="landing-time.mp4" data-open="eta-film" aria-label="Play landing time prediction video, 24 seconds">
-          <img src="arrival-map.png" width="960" height="574" alt="Six aircraft approaching Incheon International Airport along different routes">
+        <a class="visual movie" href="landing-time.mp4?scitech2026" data-open="eta-film" aria-label="Play the AIAA SciTech 2026 landing time demo, 29 seconds">
+          <img src="arrival-map.png?scitech2026" width="960" height="624" alt="Six aircraft approaching Incheon International Airport along different routes">
           <span class="play"><svg class="icon" aria-hidden="true"><use href="#play"/></svg></span>
-          <span class="duration">0:24</span>
+          <span class="duration">0:29</span>
         </a>
         <div class="paper">
           <h3><a href="https://arxiv.org/abs/2512.08281">Probabilistic Multi-Agent Aircraft Landing Time Prediction</a></h3>
@@ -75,7 +75,7 @@
             <a href="https://arxiv.org/pdf/2512.08281">Paper</a>
             <a href="https://doi.org/10.2514/6.2026-1764">AIAA</a>
             <a href="https://github.com/atmcl/multiagent-landing-time-prediction">Code</a>
-            <a href="landing-time.mp4" data-open="eta-film">Video</a>
+            <a href="landing-time.mp4?scitech2026" data-open="eta-film">Video</a>
             <button hidden data-cite="eta">BibTeX</button>
           </nav>
         </div>
@@ -133,10 +133,14 @@
 
   <dialog id="eta-film" aria-labelledby="film-title">
     <div class="dialog-head"><h2 id="film-title">Landing time prediction at Incheon</h2></div>
-    <video controls playsinline preload="none" poster="poster.webp" aria-label="Two arrival scenarios at Incheon" aria-describedby="video-note" src="landing-time.mp4"></video>
+    <video controls playsinline loop muted preload="none" poster="poster.webp?scitech2026" aria-label="AIAA SciTech 2026 presentation demo" aria-describedby="video-note">
+      <source media="(max-width: 730px) and (orientation: portrait)" src="landing-time-portrait.mp4" type="video/mp4">
+      <source src="landing-time.mp4?scitech2026" type="video/mp4">
+      <a href="landing-time.mp4?scitech2026">Watch the presentation video</a>
+    </video>
     <div class="caption" id="video-note">
-      <p>Each curve shows a predicted distribution of time to landing. The white dots mark the observed times. AAR762 and KAL690 were near the same location in two different scenes, but their predicted standard deviations were 19 and 82 seconds, respectively.</p>
-      <p>Animated reconstruction of <a href="https://arxiv.org/html/2512.08281v3#S4.F7">Fig. 7 in the revised paper</a>. The flight paths are approximate. The predictions and observations come from the figure.</p>
+      <p>Follow the same flight by color on the map and in the chart. The chart compares four models’ predictions with the actual time remaining until landing, in seconds.</p>
+      <p>Original demo from my AIAA SciTech 2026 presentation. For updated results, see the <a href="https://arxiv.org/abs/2512.08281">revised paper</a>.</p>
     </div>
   </dialog>
   <dialog id="ditsg-figure" aria-labelledby="scenes-title">

@@ -34,8 +34,7 @@ article+article {border-top:1px solid #e8edf2}
 .visual {position:relative; display:grid; place-items:center; overflow:hidden; width:100%; border-radius:10px; border:1px solid var(--line); aspect-ratio:1.65; background:#fff}
 .visual img {width:100%; height:100%; object-fit:contain; position:absolute}
 .visual:hover {border-color:#8dabc7}
-.movie {background:#0e2a43; border:0}
-.movie img {object-fit:cover}
+.movie {background:#fff}
 .play,.expand {position:absolute; display:grid; place-items:center; border-radius:50%; color:#18334f; background:#fffffff2; box-shadow:0 2px 10px #0c1e3524; transition:transform .18s ease}
 .play {width:46px; height:46px; font-size:18px}
 .duration {position:absolute; bottom:9px; right:9px; font:600 12px/1.5 "Segoe UI",sans-serif; letter-spacing:.04em; background:#061627c9; color:white; padding:1px 6px; border-radius:4px}
@@ -69,7 +68,11 @@ dialog::backdrop {background:#0d1a30aa}
 .dialog-head h2 {font-size:21px}
 .close {display:grid; place-items:center; width:34px; height:34px; flex:none; border-radius:50%; color:var(--text); background:var(--soft)}
 .close:hover {background:var(--line)}
-video {background:#0b1a2d; width:100%; max-height:66vh; aspect-ratio:16/9}
+#eta-film {width:min(96vw,1280px)}
+video {background:white; width:100%; max-height:70vh; aspect-ratio:auto 160/59; object-fit:contain}
+@media(max-width:730px) and (orientation:portrait) {
+  video {aspect-ratio:auto 5/7}
+}
 .caption {padding:17px 25px 21px; font-size:15px; line-height:1.55}
 .caption p+p {margin-top:9px; font-size:14px; color:var(--muted)}
 .results {display:flex; align-items:center; justify-content:center; gap:30px; padding:6px 27px 20px}
