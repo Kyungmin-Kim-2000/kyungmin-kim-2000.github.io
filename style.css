@@ -1,0 +1,132 @@
+* {box-sizing:border-box}
+:root {
+  color-scheme:light;
+  --ink:#142337;
+  --text:#293a4d;
+  --muted:#546477;
+  --link:#1264ad;
+  --line:#dce4ec;
+  --soft:#f5f8fa;
+}
+body {margin:0; color:var(--text); background:#fff; font:16px/1.55 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif; -webkit-font-smoothing:antialiased}
+main {width:min(944px,90%); margin:0 auto; padding:clamp(38px,5.2vw,75px) 0 30px}
+h1,h2,h3,p,ul {margin:0}
+a,button {color:var(--link); text-decoration:none; text-underline-offset:3px}
+button {font:inherit; background:none; padding:0; border:0; cursor:pointer}
+a:hover,button:hover {text-decoration:underline; color:#074d90}
+:focus-visible {outline:3px solid #3381d1; outline-offset:4px; border-radius:3px}
+img,video {max-width:100%; height:auto; display:block}
+.symbols {position:absolute; width:0; height:0; overflow:hidden}
+.icon {width:1.25em; height:1.25em; flex:none; fill:none; stroke:currentColor; stroke-width:1.8; stroke-linecap:round; stroke-linejoin:round}
+h1,h2,h3,strong {color:var(--ink)}
+h1 {font-size:clamp(37px,4.2vw,46px); line-height:1.1; letter-spacing:-.045em; font-weight:680; grid-area:name}
+h1 span {display:inline-block; font:450 .45em/1.4 "Malgun Gothic","Apple SD Gothic Neo",sans-serif; letter-spacing:.015em; color:#6a788a; vertical-align:.15em; margin-left:5px}
+.intro {display:grid; grid-template-areas:"name photo" "bio photo" "links photo"; grid-template-columns:1fr 23.5%; column-gap:6%; align-items:center; padding-right:12px; margin-bottom:49px}
+.portrait {grid-area:photo; width:100%; aspect-ratio:1; border-radius:50%; object-fit:cover; object-position:center 21%; background:var(--soft)}
+.bio {grid-area:bio; margin:18px 0 21px; font-size:16.6px; line-height:1.58}
+.bio p+p {margin-top:11px}
+.contact {grid-area:links; display:flex; align-items:center; flex-wrap:wrap; gap:10px 25px; font-size:15.5px; font-weight:550}
+.contact a,.award,footer a {display:inline-flex; align-items:center; gap:7px}
+h2 {letter-spacing:-.028em; font-weight:650; font-size:27px; line-height:1.3}
+section>h2 {border-bottom:1px solid var(--line); padding-bottom:11px}
+article {display:grid; grid-template-columns:30.2% 1fr; gap:3.7%; align-items:center; padding:27px 0 29px}
+article+article {border-top:1px solid #e8edf2}
+.visual {position:relative; display:grid; place-items:center; overflow:hidden; width:100%; border-radius:10px; border:1px solid var(--line); aspect-ratio:1.65; background:#fff}
+.visual img {width:100%; height:100%; object-fit:contain; position:absolute}
+.visual:hover {border-color:#8dabc7}
+.movie {background:#0e2a43; border:0}
+.movie img {object-fit:cover}
+.play,.expand {position:absolute; display:grid; place-items:center; border-radius:50%; color:#18334f; background:#fffffff2; box-shadow:0 2px 10px #0c1e3524; transition:transform .18s ease}
+.play {width:46px; height:46px; font-size:18px}
+.duration {position:absolute; bottom:9px; right:9px; font:600 12px/1.5 "Segoe UI",sans-serif; letter-spacing:.04em; background:#061627c9; color:white; padding:1px 6px; border-radius:4px}
+.expand {width:29px; height:29px; font-size:13px; bottom:8px; right:8px; border:1px solid #dce3ea; box-shadow:none}
+.visual:hover :is(.play,.expand) {transform:scale(1.11)}
+.paper {font-size:15px; line-height:1.48; min-width:0}
+h3 {font-size:19.5px; font-weight:680; line-height:1.3; letter-spacing:-.018em; text-wrap:pretty; margin-bottom:6px}
+h3 a {color:inherit}
+.authors a {color:inherit}
+.authors a:hover {color:var(--link)}
+.authors strong {font-weight:650}
+.venue {margin-top:2px; color:var(--muted)}
+.award {font-size:14.4px; color:#8a560c; font-weight:600; margin-top:5px; line-height:1.38}
+.award .icon {width:17px; height:17px; color:#b87713}
+.summary {margin:9px 0; color:#3b4a5c; line-height:1.5; text-wrap:pretty}
+.links {display:flex; flex-wrap:wrap; align-items:center; row-gap:6px; font-size:14.7px; line-height:1.5; font-weight:550}
+.links>*+* {display:inline-flex; align-items:center}
+.links>*+*::before {content:"/"; margin:0 11px; color:#a5b3c0; font-weight:400; pointer-events:none}
+.links [hidden] {display:none}
+.education {margin:20px 0 52px}
+ul {padding:14px 0 0; list-style:none}
+li {display:grid; gap:14px; grid-template-columns:1.8fr 1fr 95px; font-size:15px; padding:5px 0}
+li span:first-child {font-weight:550; color:var(--ink)}
+li span:last-child {text-align:right; color:var(--muted)}
+footer {border-top:1px solid var(--line); padding-top:19px; display:flex; justify-content:space-between; align-items:center; font-size:14px; color:var(--muted)}
+footer .icon {width:16px}
+body:has(dialog[open]) {overflow:hidden}
+dialog {width:min(94vw,1000px); max-width:none; max-height:92vh; max-height:92dvh; padding:0; margin:auto; border:none; border-radius:14px; color:var(--text); box-shadow:0 25px 80px #03153138; overscroll-behavior:contain}
+dialog::backdrop {background:#0d1a30aa}
+.dialog-head,.copy-row {display:flex; justify-content:space-between; align-items:center; gap:12px; padding:15px 24px}
+.dialog-head h2 {font-size:21px}
+.close {display:grid; place-items:center; width:34px; height:34px; flex:none; border-radius:50%; color:var(--text); background:var(--soft)}
+.close:hover {background:var(--line)}
+video {background:#0b1a2d; width:100%; max-height:66vh; aspect-ratio:16/9}
+.caption {padding:17px 25px 21px; font-size:15px; line-height:1.55}
+.caption p+p {margin-top:9px; font-size:14px; color:var(--muted)}
+.results {display:flex; align-items:center; justify-content:center; gap:30px; padding:6px 27px 20px}
+.results img {width:49%}
+.results p {max-width:31ch}
+.examples {width:96%; margin:auto}
+.gallery {margin:0 auto; max-width:760px; padding:0 16px}
+.scene {position:relative; overflow:hidden; aspect-ratio:888/510; border:1px solid var(--line)}
+.scene img {position:absolute; max-width:none; width:316%; height:auto; left:0; top:0; transform:translate(var(--x),var(--y))}
+.choices {display:flex; align-items:center; justify-content:center; gap:6px; margin:6px 0 18px; color:var(--muted); font-size:15px}
+.choices span {margin-right:6px}
+.choices button {background:var(--soft); color:var(--text); width:36px; height:36px; border-radius:6px; font-weight:600}
+.choices button[aria-pressed=true],.copy {background:var(--link); color:#fff}
+#citation {width:min(94vw,680px)}
+pre {background:var(--soft); margin:0 24px; padding:18px; border:1px solid var(--line); border-radius:6px; white-space:pre-wrap; overflow-wrap:anywhere; font:14px/1.6 Consolas,monospace}
+.copy {border-radius:6px; padding:8px 14px; flex:none; font-size:14px}
+.copy-row {font-size:14px}
+@media(max-width:900px) {
+  .intro {column-gap:4%; padding-right:0}
+  .bio {font-size:16px}
+  .contact {gap:8px 19px; font-size:15px}
+  li {grid-template-columns:1.55fr 1fr 83px}
+  article {grid-template-columns:31% 1fr; gap:4%}
+}
+@media(max-width:730px) {
+  main {width:min(90%,590px); padding-top:32px}
+  .intro {grid-template-areas:"name photo" "bio bio" "links links"; grid-template-columns:1fr min(23vw,114px); gap:0 12px; margin-bottom:35px}
+  h1 {font-size:clamp(29px,7.1vw,39px)}
+  h1 span {display:block; font-size:17px; margin:7px 0 0}
+  .bio {margin:20px 0 18px}
+  .contact {gap:10px 19px}
+  h2 {font-size:24px}
+  article {grid-template-columns:1fr; gap:17px; padding:23px 0 28px}
+  .visual {aspect-ratio:1.85}
+  h3 {font-size:19.5px}
+  .award {align-items:flex-start}
+  .award .icon {margin-top:1px}
+  .education {margin:9px 0 36px}
+  li {grid-template-columns:1fr auto; gap:3px 6px; padding:8px 0}
+  li span:nth-child(2) {grid-area:2/1/3/3; color:var(--muted)}
+  .results {flex-direction:column; padding:4px 16px 17px; gap:12px; font-size:15px}
+  .results img {width:min(96%,380px)}
+  .results p {max-width:100%}
+  .dialog-head,.copy-row,.caption {padding:15px 16px}
+  .dialog-head h2 {font-size:18px}
+  .choices {gap:3px; font-size:14px}
+  .choices button {width:32px; height:34px}
+  pre {font-size:13px; margin:0 15px; padding:11px}
+}
+@media(max-width:500px) {
+  .contact a:first-child {width:100%}
+  .links>*+*::before {margin:0 8px}
+  .visual {aspect-ratio:1.68}
+}
+@media(prefers-reduced-motion:reduce) {.play,.expand {transition:none}}
+@media print {
+  main {width:100%; padding-top:0}
+  article {break-inside:avoid}
+  .play,.duration,.expand,.links button,footer {display:none}
+}
