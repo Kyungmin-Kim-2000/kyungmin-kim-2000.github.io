@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width,initial-scale=1">
   <title>Kyungmin Kim | Korea Aerospace University</title>
-  <meta name="description" content="Kyungmin Kim is a Ph.D. student at Korea Aerospace University studying aircraft landing time prediction, air traffic generation, and flight trajectory anomaly detection.">
+  <meta name="description" content="Kyungmin Kim is a Ph.D. student at Korea Aerospace University studying aircraft landing time prediction and air traffic scene generation.">
   <link rel="canonical" href="https://kyungmin-kim-2000.github.io/">
   <meta property="og:type" content="website">
   <meta property="og:title" content="Kyungmin Kim | Korea Aerospace University">
@@ -13,8 +13,8 @@
   <meta property="og:image" content="https://kyungmin-kim-2000.github.io/arrival-map.png?scitech2026">
   <meta property="og:image:alt" content="Six flights approaching Incheon International Airport">
   <link rel="icon" type="image/svg+xml" href="favicon.svg">
-  <link rel="stylesheet" href="style.css?scitech2026">
-  <script src="site.js" defer></script>
+  <link rel="stylesheet" href="style.css?research2">
+  <script src="site.js?research2" defer></script>
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
@@ -48,7 +48,7 @@
       <img class="portrait" src="kyungmin-kim.jpg" alt="Kyungmin Kim" width="1019" height="1274" fetchpriority="high">
       <div class="bio">
         <p>I’m a Ph.D. student in Air Transportation at <a href="https://www.kau.ac.kr/">Korea Aerospace University</a>. I work with <a href="https://atmcl.kau.ac.kr/people">Prof. Keumjin Lee</a> in the <a href="https://atmcl.kau.ac.kr/">Air Transportation Modeling and Control Laboratory</a> (ATMCL).</p>
-        <p>I study how aircraft interact as they approach an airport. I use flight trajectories to predict landing times, generate realistic air traffic scenarios, and detect unusual flight paths.</p>
+        <p>I study how aircraft interact as they approach an airport. I use flight trajectories to predict landing times and generate realistic air traffic scenarios.</p>
       </div>
       <nav class="contact" aria-label="Contact and profiles">
         <a href="mailto:kyungmin.kim@kau.kr"><svg class="icon" aria-hidden="true"><use href="#mail"/></svg>kyungmin.kim@kau.kr</a>
@@ -100,24 +100,6 @@
           </nav>
         </div>
       </article>
-
-      <article id="vae">
-        <a class="visual vae" href="vae-trajectories.webp" data-open="vae-figure" aria-label="View the anomaly detection results and examples">
-          <img src="vae-trajectories.webp" width="1372" height="1078" alt="Unusual flight paths in red among typical arrivals in gray at Incheon" loading="lazy">
-          <span class="expand"><svg class="icon" aria-hidden="true"><use href="#expand"/></svg></span>
-        </a>
-        <div class="paper">
-          <h3><a href="https://www.dbpia.co.kr/journal/articleDetail?nodeId=NODE12340760">Flight Trajectory Anomaly Detection based on Variational Autoencoder</a></h3>
-          <p class="authors"><strong>Kyungmin Kim</strong>, Byul Kang, <a href="https://seokbinyoon96.github.io/">Seokbin Yoon</a>, Keumjin Lee</p>
-          <p class="venue"><em>KSAS Spring Conference</em>, 2025 · In Korean</p>
-          <p class="summary">We trained a variational autoencoder on typical arrivals at Incheon. Large reconstruction errors helped us identify unusual trajectories, including missed approaches and long detours.</p>
-          <nav class="links" aria-label="Anomaly detection resources">
-            <a href="https://www.dbpia.co.kr/journal/articleDetail?nodeId=NODE12340760">Paper</a>
-            <a href="vae-trajectories.webp" data-open="vae-figure">Results</a>
-            <button hidden data-cite="vae">BibTeX</button>
-          </nav>
-        </div>
-      </article>
     </section>
 
     <section class="education" aria-labelledby="education">
@@ -150,15 +132,6 @@
       <div class="scene"><img loading="lazy" width="2806" height="1103" src="ditsg-scenes.png" alt="DiTSG scene with 11 aircraft"></div>
     </div>
     <div class="caption"><p>The colored tracks show individual aircraft. The gray lines trace published arrival routes. DiTSG chooses how to distribute traffic across the four entry fixes using only the required arrival times.</p><p>From <a href="https://arxiv.org/abs/2610.16959">Fig. 4 in the DiTSG paper</a>.</p></div>
-  </dialog>
-  <dialog id="vae-figure" aria-labelledby="vae-title">
-    <div class="dialog-head"><h2 id="vae-title">Unusual arrivals at Incheon</h2></div>
-    <div class="results">
-      <img loading="lazy" width="1372" height="1078" src="vae-trajectories.webp" alt="The VAE flagged 135 of 9,104 trajectories. Flagged paths are shown in red.">
-      <p>The VAE flagged <strong>135 of 9,104</strong> trajectories for review. Red tracks exceeded the reconstruction error threshold. Gray tracks show typical arrivals.</p>
-    </div>
-    <img class="examples" loading="lazy" width="2100" height="503" src="vae-examples.webp" alt="From left to right, a near-threshold flight, a missed approach, and a large detour">
-    <div class="caption"><p>From left to right, a flight just above the threshold, a missed approach, and a wide detour. An unusual trajectory does not necessarily indicate an unsafe flight.</p><p>Figures from the <a href="https://www.dbpia.co.kr/journal/articleDetail?nodeId=NODE12340760">2025 KSAS Spring Conference</a> presentation.</p></div>
   </dialog>
   <dialog id="citation" aria-labelledby="citation-title">
     <div class="dialog-head"><h2 id="citation-title">BibTeX</h2></div>

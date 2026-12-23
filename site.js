@@ -18,15 +18,6 @@ const citations = {
   archivePrefix = {arXiv},
   note = {Accepted at AICAP 2027},
   url = {https://arxiv.org/abs/2610.16959}
-}`,
-  vae: `@inproceedings{kim2025anomaly,
-  title = {Flight Trajectory Anomaly Detection based on Variational Autoencoder},
-  author = {Kim, Kyungmin and Kang, Byul and Yoon, Seokbin and Lee, Keumjin},
-  booktitle = {Proceedings of the KSAS Spring Conference},
-  year = {2025},
-  pages = {435--436},
-  note = {In Korean},
-  url = {https://www.dbpia.co.kr/journal/articleDetail?nodeId=NODE12340760}
 }`
 };
 
