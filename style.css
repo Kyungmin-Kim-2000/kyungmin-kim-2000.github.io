@@ -22,10 +22,10 @@ h1,h2,h3,strong {color:var(--ink)}
 h1 {font-size:clamp(37px,4.2vw,46px); line-height:1.1; letter-spacing:-.045em; font-weight:680; grid-area:name}
 h1 span {display:inline-block; font:450 .45em/1.4 "Malgun Gothic","Apple SD Gothic Neo",sans-serif; letter-spacing:.015em; color:#6a788a; vertical-align:.15em; margin-left:5px}
 .intro {display:grid; grid-template-areas:"name photo" "bio photo" "links photo"; grid-template-columns:1fr 23.5%; column-gap:6%; align-items:center; padding-right:12px; margin-bottom:49px}
-.portrait {grid-area:photo; width:100%; aspect-ratio:1; border-radius:50%; object-fit:cover; object-position:center 21%; background:var(--soft)}
+.portrait {grid-area:photo; width:min(100%,184px); justify-self:center; aspect-ratio:1; border-radius:50%; object-fit:cover; object-position:center 21%; background:var(--soft)}
 .bio {grid-area:bio; margin:18px 0 21px; font-size:16.6px; line-height:1.58}
-.bio p+p {margin-top:11px}
-.contact {grid-area:links; display:flex; align-items:center; flex-wrap:wrap; gap:10px 25px; font-size:15.5px; font-weight:550}
+.contact {grid-area:links; display:flex; align-items:center; flex-wrap:wrap; gap:10px 20px; font-size:15.5px; font-weight:550}
+.contact span {display:flex; align-items:center; gap:inherit; flex-wrap:wrap}
 .contact a,.award,footer a {display:inline-flex; align-items:center; gap:7px}
 h2 {letter-spacing:-.028em; font-weight:650; font-size:27px; line-height:1.3}
 section>h2 {border-bottom:1px solid var(--line); padding-bottom:11px}
@@ -43,14 +43,14 @@ article+article {border-top:1px solid #e8edf2}
 .paper {font-size:15px; line-height:1.48; min-width:0}
 h3 {font-size:19.5px; font-weight:680; line-height:1.3; letter-spacing:-.018em; text-wrap:pretty; margin-bottom:6px}
 h3 a {color:inherit}
-.authors a {color:inherit}
-.authors a:hover {color:var(--link)}
+.authors a {white-space:nowrap; color:#245d90}
+.authors a:hover {color:#074d90}
+.authors strong a {color:inherit}
 .authors strong {font-weight:650}
 .venue {margin-top:2px; color:var(--muted)}
 .award {font-size:14.4px; color:#8a560c; font-weight:600; margin-top:5px; line-height:1.38}
 .award .icon {width:17px; height:17px; color:#b87713}
-.summary {margin:9px 0; color:#3b4a5c; line-height:1.5; text-wrap:pretty}
-.links {display:flex; flex-wrap:wrap; align-items:center; row-gap:6px; font-size:14.7px; line-height:1.5; font-weight:550}
+.links {display:flex; margin-top:11px; flex-wrap:wrap; align-items:center; row-gap:6px; font-size:14.7px; line-height:1.5; font-weight:550}
 .links>*+* {display:inline-flex; align-items:center}
 .links>*+*::before {content:"/"; margin:0 11px; color:#a5b3c0; font-weight:400; pointer-events:none}
 .links [hidden] {display:none}
@@ -99,7 +99,7 @@ pre {background:var(--soft); margin:0 24px; padding:18px; border:1px solid var(-
   h1 {font-size:clamp(29px,7.1vw,39px)}
   h1 span {display:block; font-size:17px; margin:7px 0 0}
   .bio {margin:20px 0 18px}
-  .contact {gap:10px 19px}
+  .contact {gap:10px clamp(12px,4vw,19px); font-size:clamp(13px,3.85vw,15px)}
   h2 {font-size:24px}
   article {grid-template-columns:1fr; gap:17px; padding:23px 0 28px}
   .visual {aspect-ratio:1.85}
@@ -116,7 +116,7 @@ pre {background:var(--soft); margin:0 24px; padding:18px; border:1px solid var(-
   pre {font-size:13px; margin:0 15px; padding:11px}
 }
 @media(max-width:500px) {
-  .contact a:first-child {width:100%}
+  .contact a {gap:5px}
   .links>*+*::before {margin:0 8px}
   .visual {aspect-ratio:1.68}
 }
